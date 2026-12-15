@@ -46,6 +46,12 @@ strong{font-weight:800;color:var(--burg)}
 
 .tag{text-align:center;margin:32px 0 0;direction:ltr;font-weight:800;line-height:1.2;font-size:clamp(30px,9vw,46px);letter-spacing:.5px;text-transform:uppercase;filter:drop-shadow(0 1px 0 #c9a227) drop-shadow(0 2px 0 #c9a227) drop-shadow(0 3px 0 #a8800f) drop-shadow(0 4px 0 #8f6b0f) drop-shadow(0 10px 10px rgba(11,18,36,.35))}
 .tag span{display:block;background:linear-gradient(180deg,#b3264f 0%,#7a1f3d 55%,#4a0f24 100%);-webkit-background-clip:text;background-clip:text;color:transparent;-webkit-text-fill-color:transparent}
+
+.media h2{margin:0 0 12px;font-size:22px;font-weight:800;color:var(--navy);text-align:center}
+.media video{display:block;width:100%;border-radius:14px;border:2px solid var(--gold);background:#000}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:12px}
+.grid img{display:block;width:100%;aspect-ratio:4/5;object-fit:contain;background:#000;border-radius:14px;border:1px solid var(--gold)}
+.grid img:last-child{grid-column:1/-1;width:calc(50% - 5px);justify-self:center}
 </style>
 </head>
 <body>
@@ -71,8 +77,7 @@ strong{font-weight:800;color:var(--burg)}
   </section>
 
   <section>
-    <p>🔥 من خلال كورس:</p>
-    <span class="course">🩺 <strong>Applied Anatomy for Medical Imaging Students</strong> 🩺</span>
+    <p>🔥 محاضرة مراجعة لإمتحانك، وفي نفس الوقت هتشوفها على حالات حقيقية مش مجرد صورة بس</p>
     <p>هنتعلم التشريح بطريقة مختلفة، ونربط كل معلومة بالتطبيق العملي في شغلك: 🎯</p>
     <p>🩻 اللي بتدرسه هو اللي هتشوفه في تدريبك وشغلك.</p>
     <p>🔍 هتتعلم تشوف، تفهم، تحدد، وتربط المعلومة التشريحية بالصورة الطبية.</p>
@@ -85,8 +90,8 @@ strong{font-weight:800;color:var(--burg)}
 
   <section>
     <p>💻 <strong>Online Course</strong></p>
-    <span class="when">📅 الموعد يوم الثلاثاء 15/12/2026 الساعة 8م</span>
-    <span class="price">💰 <strong>سعر الكورس: 300 جنيه بس</strong> 🎉</span>
+    <span class="when">📅 الموعد يوم الأربعاء 16/12/2026 الساعة 8م</span>
+    <span class="price">💰 <strong>سعر المحاضرة: 150 جنيه بس</strong> 🎉</span>
     <p>📩 لو عايز تبدأ تتعلم بالطريقة الصح، ابعت كلمة <strong>ANATOMY</strong> لمعرفة تفاصيل الاشتراك 👇</p>
     <a class="btn pulse" href="https://wa.me/201030391975?text=ANATOMY" target="_blank" rel="noopener">
       <svg width="28" height="28" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.2 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.3-.7-2.8-1.1-4.6-4-4.7-4.2-.1-.2-1.1-1.5-1.1-2.8s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.4 0 .5l-.4.6c-.1.2-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.1 1 2.1 1.3 2.4 1.5.3.1.5.1.6-.1l.9-1.1c.2-.2.4-.2.6-.1l1.9.9c.3.1.5.2.5.3.1.1.1.6-.1 1.2z"/></svg>
@@ -96,6 +101,18 @@ strong{font-weight:800;color:var(--burg)}
   </section>
 
   <p class="tag"><span>Learn Anatomy.</span><span>Understand Imaging.</span><span>Build Your Future.</span></p>
+
+  <section class="media">
+    <h2>🩻 نماذج من اللي هنشرحه</h2>
+    <video controls playsinline preload="metadata" poster="media/demo-poster.jpg"><source src="media/demo.mp4" type="video/mp4"></video>
+    <div class="grid">
+      <img src="media/brain.png" alt="MRI Brain" loading="lazy">
+      <img src="media/carotid.png" alt="CT Neck" loading="lazy">
+      <img src="media/maxillary.png" alt="CT Facial Bones" loading="lazy">
+      <img src="media/mip.png" alt="MIP Carotid Angiography" loading="lazy">
+      <img src="media/mip_2.png" alt="MIP Carotid Angiography" loading="lazy">
+    </div>
+  </section>
 </main>
 </body>
 </html>
